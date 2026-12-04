@@ -11,7 +11,7 @@ export interface AttendanceDetails {
     attendanceDate: string;
     
     loginTime: string;
-    logoutTime: string;
+    logoutTime: string | null;
     
     status: AttendanceStatus;
 

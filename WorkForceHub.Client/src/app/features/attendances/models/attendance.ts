@@ -5,7 +5,7 @@ export interface Attendance {
     employeeId: number;
     attendanceDate: string;
     loginTime: string;
-    logoutTime: string;
+    logoutTime: string | null;
     status: AttendanceStatus;
     createdAt: string;
     updatedAt: string | null;

@@ -6,7 +6,7 @@ export interface CreateAttendance {
     attendanceDate: string;
     
     loginTime: string;
-    logoutTime: string;
+    logoutTime: string | null;
     
     status: AttendanceStatus;
 }
