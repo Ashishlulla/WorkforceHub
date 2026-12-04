@@ -31,6 +31,9 @@ namespace WorkForceHub.Application.MappingProfile
                     opt => opt.MapFrom(src => src.Employee.EmployeeCode))
                 .ForMember(dest => dest.EmployeeName,
                     opt => opt.MapFrom(src => src.Employee.FirstName + " " + src.Employee.LastName));
+
+            // Attendance ---> UpdateAttendanceDto
+            CreateMap<Attendance, UpdateAttendanceDto>();
         }
     }
 }

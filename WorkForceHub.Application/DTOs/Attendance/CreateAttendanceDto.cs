@@ -9,8 +9,7 @@ namespace WorkForceHub.Application.DTOs.Attendance
 
         public TimeOnly? LoginTime { get; set; }
         public TimeOnly? LogoutTime { get; set; }
+        
         public AttendanceStatus Status { get; set; }
-
-       
     }
 }

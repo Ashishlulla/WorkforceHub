@@ -118,6 +118,13 @@ namespace WorkForceHub.Application.Services
             return _mapper.Map<AttendanceDto>(updatedAttendance);
         }
 
+        public async Task<UpdateAttendanceDto> GetUpdateAttendanceForUpdateAsync(int id)
+        {
+            Attendance attendance = await EnsureAttendanceExistsAsync(id);
+
+            return _mapper.Map<UpdateAttendanceDto>(attendance);
+        }
+
 
         #region HelperMethods
         private async Task<Employee> EnsureEmployeeExistsAsync(int employeeId) {

@@ -12,6 +12,8 @@ namespace WorkForceHub.Application.Interfaces.ServiceInterfaces
 
         Task<AttendanceDetailsDto> GetAttendanceDetailsByIdAsync(int id);
 
+        Task<UpdateAttendanceDto> GetUpdateAttendanceForUpdateAsync(int id);
+
         Task<AttendanceDto> UpdateAttendanceAsync(int id, UpdateAttendanceDto updateAttendanceDto);
 
         Task DeleteAttendanceByIdAsync(int id);

@@ -41,6 +41,14 @@ namespace WorkForceHub.API.Controllers
             return Ok(attendanceDetails);
         }
 
+        [HttpGet("edit/{id:int}")]
+        public async Task<IActionResult> GetUpdateAttendanceForUpdateAsync(int id) {
+
+            var updateAttendanceDto = await _attendanceService.GetUpdateAttendanceForUpdateAsync(id);
+
+            return Ok(updateAttendanceDto);
+        }
+
         [HttpPost]
         public async Task<IActionResult> CreateAttendanceAsync([FromBody]CreateAttendanceDto createAttendanceDto) {
 
