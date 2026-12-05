@@ -8,6 +8,7 @@ import { DepartmentDetails } from './features/departments/department-details/dep
 import { ShiftList } from './features/shifts/shift-list/shift-list';
 import { ShiftsDetails } from './features/shifts/shifts-details/shifts-details';
 import { CreateShift } from './features/shifts/create-shift/create-shift';
+import { AttendanceList } from './features/attendances/attendance-list/attendance-list';
 
 export const routes: Routes = [
     //Employees routees configurations
@@ -27,5 +28,8 @@ export const routes: Routes = [
     { path: 'shifts', component: ShiftList },
     { path: 'shifts/create-shift', component: CreateShift },
     { path: 'shifts/:id', component: ShiftsDetails },
-    { path:'shifts/edit/:id', component: CreateShift}
+    { path:'shifts/edit/:id', component: CreateShift},
+
+    //Attendance routes Configuration
+    {path:'attendances', component: AttendanceList}
 ];
